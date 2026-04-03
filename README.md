@@ -111,9 +111,15 @@
     <td align="center">
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
     </td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Fetch-000000?style=for-the-badge&logo=javascript&logoColor=white" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+    </td>
     <td></td>
   </tr>
 </table>
