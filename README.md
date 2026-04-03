@@ -123,3 +123,23 @@
     <td></td>
   </tr>
 </table>
+
+<div>
+  <br/>
+  <p>Links:</p>
+  <div>
+    <a href="https://corenzy.com" style="text-decoration: none !important;">corenzy.com</a>
+    <a href="https://nego.one" style="text-decoration: none !important;">Portfolio</a>
+    <a href="https://brolve.com" style="text-decoration: none !important;">brolve.com (old)</a>
+    <a href="https://discord.com/users/682607343707488388" style="text-decoration: none !important;">Discord Profile</a>
+    <a href="https://hackerone.com/devnego" style="text-decoration: none !important;">Hackerone</a>
+    <a href="https://app.daily.dev/nego" style="text-decoration: none !important;">Daily.dev</a>
+    <a href="https://medium.com/@nihaddevv" style="text-decoration: none !important;">Medium</a>
+  </div>
+</div>
+<br/>
+<div>
+  <p>Contact:</p>
+  <a href="mailto:contact@nego.one" style="text-decoration: none !important;">contact@nego.one</a>
+  <a href="mailto:githubnego@gmail.com" style="text-decoration: none !important;">githubnego@gmail.com</a>
+</div>
