@@ -87,10 +87,10 @@
   <p>Links:</p>
   <div>
     <a href="https://corenzy.com">corenzy.com</a> ·
-    <a href="https://nego.one">Portfolio</a> ·
+    <a href="https://nihad.one">Portfolio</a> ·
     <a href="https://discord.com/users/682607343707488388">Discord Profile</a> ·
     <a href="https://hackerone.com/devnego">HackerOne</a> ·
-    <a href="https://app.daily.dev/nego">Daily.dev</a> ·
+    <a href="https://app.daily.dev/nihadd">Daily.dev</a> ·
     <a href="https://medium.com/@nihaddevv">Medium</a>
   </div>
 </div>
